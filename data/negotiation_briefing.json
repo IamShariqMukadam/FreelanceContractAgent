@@ -1,0 +1,67 @@
+[
+  {
+    "clause": "FREELANCE CONTRACT AGREEMENT\nPage 1 of 6\nFreelance Contract\nKNOW ALL MEN BY THESE PRESENTS:\nThis Freelance Contract (this \u201cContract\u201d), is entered into by and between:\nTOPTAL\na company recruiting freelancers for paid tasks (hereinafter referred to \u201cClient\u201d);\nAND\nMr/Mrs. Raja Shadman Ali S/o Liaquat A",
+    "risk": {
+      "risk_level": "UNCERTAIN \u2014 flag for human review",
+      "ensemble_score": 0.686,
+      "signal_similarity": 0.871,
+      "signal_llm_judge": 0.5,
+      "classifier_confidence": 0.432,
+      "disagreement": 0.186,
+      "matched_risk_type": "Indemnification"
+    },
+    "counterproposal": "\"I propose revising the contract to include mutual indemnification provisions, whereby both parties agree to indemnify and hold harmless the other from any claims, damages, or expenses arising from their respective negligence or breach of contract. This revision is necessary to allocate risk fairly and proportionately between the parties, as the current draft may disproportionately expose the freelancer to indemnification risks. By incorporating mutual indemnification, we can ensure a more balanced and equitable contract that protects the interests of both the client and the freelancer.\""
+  },
+  {
+    "clause": "1. Retained Rights: Each party will retain all right, title, and interest in and to its own Pre\u2010Existing Intellectual\nProperty irrespective of any disclosure of such Pre\u2010Existing Intellectual Property to the other party, subject to\nany licenses granted herein.",
+    "risk": {
+      "risk_level": "High",
+      "ensemble_score": 0.75,
+      "signal_similarity": 1.0,
+      "signal_llm_judge": 0.5,
+      "classifier_confidence": 0.636,
+      "disagreement": 0.25,
+      "matched_risk_type": "IP Assignment"
+    },
+    "counterproposal": "We propose revising the clause to explicitly state that \"neither party acquires any ownership or intellectual property rights in the other party's Pre-Existing Intellectual Property\" to clarify that disclosure does not imply transfer of ownership. This revision is necessary to mitigate the risk of involuntary IP assignment and ensure that each party's pre-existing intellectual property remains solely their own. By adding this language, we can establish a clear boundary between the parties' respective intellectual property rights, consistent with the intention of retaining pre-existing IP as expressed in the original clause."
+  },
+  {
+    "clause": "2. Pre\u2010Existing Intellectual Property: Freelancer will not use any Freelancer or third party Pre\u2010Existing Intellectual\nProperty in connection with this Contract unless Freelancer has the right to use it for Client\u2019s benefit. If Freelancer\nis not the owner of such Pre\u2010Existing Intellectual Property, ",
+    "risk": {
+      "risk_level": "High",
+      "ensemble_score": 0.75,
+      "signal_similarity": 1.0,
+      "signal_llm_judge": 0.5,
+      "classifier_confidence": 0.844,
+      "disagreement": 0.25,
+      "matched_risk_type": "Non-Compete"
+    },
+    "counterproposal": "We propose revising the clause to \"Freelancer shall not use any pre-existing intellectual property that would infringe on Client's rights or compromise the originality of the work product, unless explicitly authorized by Client in writing.\" This limitation is necessary to protect the freelancer's existing business interests and prevent overbroad restrictions on their ability to use their own intellectual property. By narrowing the scope to only pre-existing IP that would infringe on Client's rights, we can mitigate the non-compete risk while still safeguarding Client's legitimate interests."
+  },
+  {
+    "clause": "3. Ownership of Deliverables: Subject to Freelancer and third-party rights in Pre\u2010Existing Intellectual Property, all\nDeliverables, whether complete or in progress, and all Intellectual Property Rights related thereto shall belong\nto Client, and Freelancer hereby assigns such rights to Client. Freel",
+    "risk": {
+      "risk_level": "High",
+      "ensemble_score": 0.75,
+      "signal_similarity": 1.0,
+      "signal_llm_judge": 0.5,
+      "classifier_confidence": 0.604,
+      "disagreement": 0.25,
+      "matched_risk_type": "IP Assignment"
+    },
+    "counterproposal": "We propose revising Clause 3 to \"Freelancer retains ownership of all Deliverables and Intellectual Property Rights, and grants Client a non-exclusive, perpetual license to use said Deliverables for the purposes outlined in this agreement.\" This revised clause balances the client's needs with the freelancer's interests, as assigning IP rights can have unintended consequences and unfairly restrict the freelancer's ability to reuse their work. By granting a license instead of assigning ownership, the freelancer maintains control over their creations while still allowing the client to utilize the deliverables as intended."
+  },
+  {
+    "clause": "4. No Rights to Client\u2019s Intellectual Property: Except for the limited license to use materials provided by Client as\nmay be necessary in order for Freelancer to perform Services under this Contract, Freelancer is granted no right,\ntitle, or interest in any Client Intellectual Property.\nII. CONFIDEN",
+    "risk": {
+      "risk_level": "High",
+      "ensemble_score": 0.75,
+      "signal_similarity": 1.0,
+      "signal_llm_judge": 0.5,
+      "classifier_confidence": 0.549,
+      "disagreement": 0.25,
+      "matched_risk_type": "IP Assignment"
+    },
+    "counterproposal": "We propose revising Clause 4 to explicitly state that any intellectual property rights created by the Freelancer in the course of providing Services under this Contract shall remain the property of the Freelancer, with the Client receiving a non-exclusive license to use such rights for the purposes of the project. This revision is necessary to prevent unintended assignment of the Freelancer's intellectual property and to clarify the scope of the limited license granted to the Client. By doing so, we aim to balance the Client's need to use the delivered work with the Freelancer's need to protect their own intellectual property rights."
+  }
+]

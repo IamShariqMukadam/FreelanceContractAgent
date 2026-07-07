@@ -1,0 +1,21 @@
+                           precision    recall  f1-score   support
+
+           Agreement Date       0.59      0.83      0.69        95
+          Anti-Assignment       0.91      0.89      0.90       131
+             Audit Rights       0.93      0.94      0.93       129
+         Cap On Liability       0.95      0.92      0.94       134
+            Document Name       0.96      0.97      0.97       104
+           Effective Date       0.55      0.24      0.33        89
+              Exclusivity       0.55      0.63      0.59        82
+          Expiration Date       0.78      0.85      0.81        93
+            Governing Law       0.96      0.94      0.95        93
+                Insurance       0.94      0.95      0.94       112
+            License Grant       0.86      0.83      0.84       156
+       Minimum Commitment       0.89      0.78      0.83        85
+                  Parties       0.98      0.98      0.98       511
+Post-Termination Services       0.69      0.80      0.74        90
+   Revenue/Profit Sharing       0.93      0.95      0.94        84
+
+                 accuracy                           0.87      1988
+                macro avg       0.83      0.83      0.83      1988
+             weighted avg       0.87      0.87      0.87      1988

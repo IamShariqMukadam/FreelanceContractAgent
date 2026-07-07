@@ -1,0 +1,6 @@
+venv/
+data/cuad/CUAD_v1.zip
+data/cuad/CUAD_v1/
+__pycache__/
+*.pyc
+.git/
